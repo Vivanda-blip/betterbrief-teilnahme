@@ -1,0 +1,18 @@
+:is(#bewertung,#auswertung,#veranstaltungsinfos,#gestaltung)>.eyebrow,#verwaltung>.heading>div>.eyebrow{font-size:24px;font-weight:800}
+#gestaltung>.eyebrow,#verwaltung>.heading>div>.eyebrow{overflow-wrap:anywhere}
+.questionnaire-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;margin-top:24px}
+#run-pin{display:flex;align-items:flex-start;justify-content:center;min-width:0}
+#run-image{display:block;max-width:100%;max-height:75vh;width:auto;height:auto;object-fit:contain}
+#run-choices{display:grid;gap:10px;margin:20px 0}
+#run-choices button{text-align:left;background:#fff;color:#222a26}
+#run-choices button[aria-pressed=true]{background:#294d37;color:#fff;border:2px solid #142e1d}
+#run-choices button[aria-pressed=true]::before{content:'✓ ';}
+#run-progress-bar{width:100%;accent-color:#294d37}
+#run-error{color:#9b2525}
+body #run-finish{margin-top:20px;border-width:3px;border-style:solid;font-weight:800;padding:12px 24px}
+.questionnaire-controls{min-width:0}
+.run-help{position:relative;padding-right:44px}.run-help p{margin:0 0 10px}
+body #run-help-close{position:absolute;right:6px;top:6px;width:30px;height:30px;padding:0;border:0;background:transparent;color:inherit;font-size:23px;line-height:30px}
+body #run-help-dismiss,body #run-help-show{font-size:12px;padding:5px 8px;background:transparent;color:inherit}
+#run-help[hidden],#run-help-show[hidden],#run-help-storage[hidden]{display:none}
+@media(max-width:700px){.questionnaire-layout{grid-template-columns:1fr;gap:24px}#run-image{max-height:55vh}.questionnaire-controls .rating-actions{flex-wrap:wrap}}

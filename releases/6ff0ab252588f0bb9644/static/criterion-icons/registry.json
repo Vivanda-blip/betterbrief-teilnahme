@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Gestaltungsdichte",
+    "left_pole": "Minimalistisch",
+    "right_pole": "Maximalistisch",
+    "left": "02_Minimalistisch.svg",
+    "right": "01_Maximalistisch.svg"
+  },
+  {
+    "name": "Farbigkeit",
+    "left_pole": "Monochrom",
+    "right_pole": "Bunt",
+    "left": "03_Monochrom.svg",
+    "right": "04_Bunt.svg"
+  },
+  {
+    "name": "Gestaltungsschwerpunkt",
+    "left_pole": "Typografie",
+    "right_pole": "Motiv",
+    "left": "05_Typofokus.svg",
+    "right": "06_Motivfokus.svg"
+  },
+  {
+    "name": "Darstellungsart",
+    "left_pole": "Grafisch",
+    "right_pole": "Realistisch",
+    "left": "07_Grafisch.svg",
+    "right": "08_Realistisch.svg"
+  },
+  {
+    "name": "Farbsättigung",
+    "left_pole": "Entsättigt",
+    "right_pole": "Gesättigt",
+    "left": "09_Entsaettigt.svg",
+    "right": "10_Gesaettigt.svg"
+  },
+  {
+    "name": "Helligkeit",
+    "left_pole": "Hell",
+    "right_pole": "Dunkel",
+    "left": "11_Hell.svg",
+    "right": "12_Dunkel.svg"
+  },
+  {
+    "name": "Räumlichkeit",
+    "left_pole": "Zweidimensional",
+    "right_pole": "Räumlich",
+    "left": "13_Zweidimensional.svg",
+    "right": "14_Raeumlich.svg"
+  },
+  {
+    "name": "Dynamik",
+    "left_pole": "Statisch",
+    "right_pole": "Dynamisch",
+    "left": "15_Statisch.svg",
+    "right": "16_Dynamisch.svg"
+  },
+  {
+    "name": "Formsprache",
+    "left_pole": "Hart/Kantig",
+    "right_pole": "Weich/Rund",
+    "left": "17_Hart-Kantig.svg",
+    "right": "18_Weich-Rund.svg"
+  },
+  {
+    "name": "Oberfläche",
+    "left_pole": "Glatt",
+    "right_pole": "Texturiert",
+    "left": "19_Glatt.svg",
+    "right": "20_Texturiert.svg"
+  },
+  {
+    "name": "Typografische Gestaltung",
+    "left_pole": "Konventionell",
+    "right_pole": "Experimentell",
+    "left": "21_Konventionelle-Typo.svg",
+    "right": "22_Experimentelle-Typo.svg"
+  },
+  {
+    "name": "Kontrast",
+    "left_pole": "Kontrastarm",
+    "right_pole": "Kontrastreich",
+    "left": "23_Kontrastarm.svg",
+    "right": "24_Kontrastreich.svg"
+  },
+  {
+    "name": "Freiraum",
+    "left_pole": "Wenig Weißraum",
+    "right_pole": "Viel Weißraum",
+    "left": "25_Wenig-Weissraum.svg",
+    "right": "26_Viel-Weissraum.svg"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "landschaft",
+    "name": "Landschaft",
+    "icon": "Tag_01_Landschaft.svg"
+  },
+  {
+    "id": "pflanzen",
+    "name": "Pflanzen",
+    "icon": "Tag_02_Pflanzen.svg"
+  },
+  {
+    "id": "tiere",
+    "name": "Tiere",
+    "icon": "Tag_03_Tiere.svg"
+  },
+  {
+    "id": "menschen",
+    "name": "Menschen",
+    "icon": "Tag_04_Menschen.svg"
+  },
+  {
+    "id": "gesicht",
+    "name": "Gesicht",
+    "icon": "Tag_05_Gesicht.svg"
+  },
+  {
+    "id": "architektur",
+    "name": "Architektur",
+    "icon": "Tag_06_Architektur.svg"
+  },
+  {
+    "id": "technik",
+    "name": "Technik",
+    "icon": "Tag_07_Technik.svg"
+  },
+  {
+    "id": "instrumente",
+    "name": "Instrumente",
+    "icon": "Tag_08_Instrumente.svg"
+  },
+  {
+    "id": "party_dekoration",
+    "name": "Party-Dekoration",
+    "icon": "Tag_09_Party-Dekoration.svg"
+  },
+  {
+    "id": "fahrzeuge",
+    "name": "Fahrzeuge",
+    "icon": "Tag_10_Fahrzeuge.svg"
+  },
+  {
+    "id": "geometrie",
+    "name": "Geometrie",
+    "icon": "Tag_11_Geometrie.svg"
+  },
+  {
+    "id": "abstrakte_formen",
+    "name": "Abstrakte Formen",
+    "icon": "Tag_12_Abstrakte-Formen.svg"
+  },
+  {
+    "id": "chrome_type",
+    "name": "Chrome Type",
+    "icon": "Tag_13_Chrome-Type.svg"
+  },
+  {
+    "id": "schrift_3d",
+    "name": "3D-Schrift",
+    "icon": "Tag_14_3D-Schrift.svg"
+  },
+  {
+    "id": "handschrift",
+    "name": "Handschrift",
+    "icon": "Tag_15_Handschrift.svg"
+  },
+  {
+    "id": "verzerrte_schrift",
+    "name": "verzerrte Schrift",
+    "icon": "Tag_16_Verzerrte-Schrift.svg"
+  },
+  {
+    "id": "collage",
+    "name": "Collage",
+    "icon": "Tag_17_Collage.svg"
+  },
+  {
+    "id": "fotomontage",
+    "name": "Fotomontage",
+    "icon": "Tag_18_Fotomontage.svg"
+  },
+  {
+    "id": "illustration",
+    "name": "Illustration",
+    "icon": "Tag_19_Illustration.svg"
+  },
+  {
+    "id": "grafik_3d",
+    "name": "3D-Grafik",
+    "icon": "Tag_20_3D-Grafik.svg"
+  },
+  {
+    "id": "fotografie",
+    "name": "Fotografie",
+    "icon": "Tag_21_Fotografie.svg"
+  },
+  {
+    "id": "neonfarben",
+    "name": "Neonfarben",
+    "icon": "Tag_22_Neonfarben.svg"
+  },
+  {
+    "id": "farbverlaeufe",
+    "name": "Farbverläufe",
+    "icon": "Tag_23_Farbverlaeufe.svg"
+  },
+  {
+    "id": "metallische_effekte",
+    "name": "metallische Effekte",
+    "icon": "Tag_24_Metallische-Effekte.svg"
+  },
+  {
+    "id": "koernung",
+    "name": "Körnung",
+    "icon": "Tag_25_Koernung.svg"
+  },
+  {
+    "id": "rastereffekt",
+    "name": "Rastereffekt",
+    "icon": "Tag_26_Rastereffekt.svg"
+  },
+  {
+    "id": "schwarz_weiss",
+    "name": "Schwarz/Weiß",
+    "icon": "Tag_27_Schwarz-Weiss.svg"
+  }
+]

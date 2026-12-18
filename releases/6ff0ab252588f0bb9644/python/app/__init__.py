@@ -1,0 +1,1 @@
+"""Lokales Fragebogen-Tool: Segment 1."""
